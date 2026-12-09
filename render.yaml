@@ -1,0 +1,20 @@
+# Render fallback — ONLY use this if Railway does not work for you.
+# Render has NO free background worker: this worker costs about $7/month
+# and needs a card. A free Render web service will NOT work for this bot —
+# it sleeps after 15 minutes with no visitors, and this bot has no website,
+# so it would sleep and miss your 8 AM / 8 PM digest.
+# To use it: push this folder to GitHub, then in Render dashboard
+# New + > Blueprint > pick the repo. Then set the env vars below.
+services:
+  - type: worker
+    name: telegram-news-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: DIGEST_CHAT_ID
+        sync: false
+      - key: DIGEST_TIMES
+        value: "08:00,20:00"
