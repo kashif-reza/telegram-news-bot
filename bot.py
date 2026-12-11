@@ -98,6 +98,53 @@ DHAKA = ZoneInfo("Asia/Dhaka")
 #     WORLD_FEEDS, not added twice.
 #   Daily Star Bangla -> only 1 usable item on /rss.xml (retested
 #     twice); added anyway, it meets the >=1 rule but contributes little.
+#   10 Dec 2026, Facebook-first BD media pass (4 more BD feeds added,
+#     16 BD total): Hi News, Ajker Patrika, Tech BD all fresh + live;
+#     Tech Bongo has no website RSS (YouTube-only creator) so its
+#     official YouTube channel RSS is used instead (channel
+#     UCEzjxFqzJ5k-M7iIL04HS0A, verified from youtube.com/@techbongo).
+#   Failed / NOT added in this pass (do not re-add without re-testing):
+#   Nutshell Today - Next.js site, /feed returns HTML homepage, /rss,
+#     /rss.xml, /api/rss all 404 -> NO RSS at all (Facebook-only)
+#   Cablgram       - cablgram.com/feed, /rss, /rss.xml all 404 -> no RSS
+#   BVNews24       - /feed returns HTML, /rss.xml 404 -> no RSS
+#   Banglanews24   - 403 / connection closed (same as 9 Dec)
+#   Sozoo Today    - SPA site, /feed returns HTML shell, 0 entries
+#   Bengaliverse   - /feed, /rss 404 -> no RSS found
+#   The Front Page - feed EXISTS (15 entries) but STALE: newest item
+#     13 Apr 2026, rest 2025 -> rejected, would inject old news
+#   Yet Fresh      - feed exists (10 entries) but STALE: all Mar 2025
+#   Infogram, The Headlines, Bongo Wiki, Noiseless Today, The Click,
+#     NexFront     - 404 / connection closed / timeout, no usable RSS
+#   Publician      - publician.com is a domain-for-sale page, not the
+#     Facebook page; no RSS
+#   Barta24, Dhaka Post, Desh Rupantor, Bangla Telegraph, Bangla Take,
+#     TechBongo24, TechWorld BD - 403 / 404 / connection closed
+#   Facebook itself has no public RSS for pages, so a Facebook page
+#     can only be covered via its website RSS or its YouTube RSS.
+#   10 Dec 2026, second expansion pass (17 more BD feeds added,
+#     33 BD total, 50 feeds overall): Amar Desh, BD24Live, MTnews24,
+#     Zoom Bangla, NewsBangla24, Agamir Somoy, Somoyer Konthosor,
+#     Daily Bangladesh, Sangbad, Sobdik, Desher Sangbad, HBnews24,
+#     Bangla News Express, Daily Eaibangla — all fresh 10 Dec 2026
+#     (Bangla News Express newest 7 Dec, within 7 days) — plus
+#     Somoy TV, Jamuna TV and Ekattor TV via official YouTube RSS
+#     (their websites are 403 / connection-closed from this VM;
+#     channel IDs verified via search: UCxHoBXkY88Tb8z1Ssj6CWsQ,
+#     UCN6sm8iHiPd0cnoUardDAnw, UCtqvtAVmad5zywaziN6CbfA).
+#   Failed / NOT added in this pass (do not re-add without re-testing):
+#   Kalbela, Shomoyer Alo, Vorer Pata, Dhaka Mail, Boishakhi News
+#     -> HTTP 403 / connection closed (Cloudflare-style blocking)
+#   Alokito Bangladesh, Amar Sangbad, Manobkantha, Desh News,
+#     DhakaTimes24, AwaazBD, Bonik Barta, The Report 24, 52BanglaTV,
+#     Asia Post -> HTTP 200 but 0 entries
+#   Bhorer Kagoj, Rupali Bangladesh, Dainik Shiksha, Protidiner
+#     Bangladesh, Daily Sangram, Star News, The News24, Daily Nawroj
+#     -> HTTP 404 on /feed, /rss, /rss.xml, /feed.xml
+#   Bangladesh Journal -> connection closed on all variants
+#   Sarabangla -> HTTP 525 on all variants (same as 9 Dec)
+#   RTV / Channel 24 / DBC News YouTube -> channel IDs not confirmed
+#     in full (truncated in search results), not added; do not guess.
 BD_FEEDS = [
     ("Prothom Alo", "https://www.prothomalo.com/feed"),
     ("Prothom Alo English", "https://en.prothomalo.com/feed"),
@@ -111,6 +158,27 @@ BD_FEEDS = [
     ("Google News BD (Bangla)", "https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6&hl=bn&gl=BD&ceid=BD:bn"),
     ("Channel i", "https://www.channelionline.com/rss.xml"),
     ("Daily Star Bangla", "https://bangla.thedailystar.net/rss.xml"),
+    ("Hi News", "https://www.hinewsbd.com/rss.xml"),
+    ("Ajker Patrika", "https://www.ajkerpatrika.com/feed"),
+    ("Tech BD", "https://tech-bd.com/feed"),
+    ("Tech Bongo (YouTube)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCEzjxFqzJ5k-M7iIL04HS0A"),
+    ("Amar Desh", "https://dailyamardesh.com/feed"),
+    ("BD24Live", "https://www.bd24live.com/feed"),
+    ("MTnews24", "https://www.mtnews24.com/feed"),
+    ("Zoom Bangla", "https://www.zoombangla.com/feed"),
+    ("NewsBangla24", "https://www.newsbangla24.com/rss.xml"),
+    ("Agamir Somoy", "https://www.agamirsomoy.com/feed.xml"),
+    ("Somoyer Konthosor", "https://www.somoyerkonthosor.com/feed"),
+    ("Daily Bangladesh", "https://www.daily-bangladesh.com/feed"),
+    ("Sangbad", "https://www.sangbad.net.bd/rss.xml"),
+    ("Sobdik", "https://sobdik.com/feed"),
+    ("Desher Sangbad", "https://deshersangbad.com/feed"),
+    ("HBnews24", "https://hbnews24.com/feed"),
+    ("Bangla News Express", "https://banglanewsexpress.com/feed"),
+    ("Daily Eaibangla", "https://dailyeaibangla.com/feed"),
+    ("Somoy TV (YouTube)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCxHoBXkY88Tb8z1Ssj6CWsQ"),
+    ("Jamuna TV (YouTube)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCN6sm8iHiPd0cnoUardDAnw"),
+    ("Ekattor TV (YouTube)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCtqvtAVmad5zywaziN6CbfA"),
 ]
 
 WORLD_FEEDS = [

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Live feed test — no Telegram token needed.
 
-Fetches every feed in bot.py (29 feeds as of 9 Dec 2026: 12 Bangladesh
+Fetches every feed in bot.py (50 feeds as of 10 Dec 2026: 33 Bangladesh
 + 17 world), prints how many items each returned, and shows real
 headlines with dates, sources and links.
 Also dry-runs the /bd (top 10), /world (top 5), /trending (top 10 BD

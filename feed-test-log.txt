@@ -1,12 +1,12 @@
 === Per-feed check (live) ===
-[OK ] Prothom Alo             67 items  https://www.prothomalo.com/feed
-       e.g. পরোটা বার্গার থেকে দুধ–চা কেক, ঢাকায় নতুন স্বাদের ৬ খাবার
-[OK ] Prothom Alo English      7 items  https://en.prothomalo.com/feed
-       e.g. PM urges armed forces to stay loyal to constitution, people
+[OK ] Prothom Alo             69 items  https://www.prothomalo.com/feed
+       e.g. ফিফটি করেই রেকর্ড গড়লেন তানজিদ, আউট হয়ে গেলেন হৃদয়
+[OK ] Prothom Alo English      6 items  https://en.prothomalo.com/feed
+       e.g. Bangladeshi youth shot dead in east London, 6 arrested
 [OK ] Daily Star               8 items  https://www.thedailystar.net/rss.xml
        e.g. Ramisa rape and murder: Sohel Rana mentions new name as charges framed
 [OK ] BBC Bangla              13 items  https://feeds.bbci.co.uk/bengali/rss.xml
-       e.g. বাংলাদেশ-ভারত-মিয়ানমারের ত্রিদেশীয় সীমান্তকে কেন 'ব্ল্যাক ট্রায়াঙ্গেল' বলা হচ্ছে?
+       e.g. শ্রীমঙ্গলে বিদেশির সামনে হিন্দু যুবকের ওপর হামলা, কী ঘটেছিল?
 [OK ] NTV                     10 items  https://www.ntvbd.com/rss.xml
        e.g. স্পোর্টস টক : পর্ব ১
 [OK ] The Business Standard   10 items  https://www.tbsnews.net/rss.xml
@@ -15,107 +15,150 @@
        e.g. সংসদ ভবন এলাকায় 'জুলাই যোদ্ধাদের' সঙ্গে পুলিশের ধাওয়া-পাল্টা ধাওয়া, গাড়ি ভাঙচুর-সড়কে আগুন
 [OK ] DW Bangla                9 items  https://rss.dw.com/rdf/rss-ben-all
        e.g. ইরানের শাসনব্যবস্থা কি ভেঙে পড়বে?
-[OK ] Google News BD (English) 100 items  https://news.google.com/rss/search?q=Bangladesh&hl=en-BD&gl=BD&ceid=BD:en
+[OK ] Google News BD (English) 102 items  https://news.google.com/rss/search?q=Bangladesh&hl=en-BD&gl=BD&ceid=BD:en
        e.g. Why Are So Few Foreign Leaders Visiting Bangladesh? - The Diplomat – Asia-Pacific Current Affairs Ma
-[OK ] Google News BD (Bangla) 107 items  https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6&hl=bn&gl=BD&ceid=BD:bn
-       e.g. তিন দিনের জর্ডান সফর শেষে দেশে ফিরেছেন রাষ্ট্রপতি - প্রথম আলো
+[OK ] Google News BD (Bangla) 106 items  https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6&hl=bn&gl=BD&ceid=BD:bn
+       e.g. লিবিয়া থেকে দেশে ফিরেছেন আরও ১৭১ অনিয়মিত বাংলাদেশি | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Banglade
 [OK ] Channel i               30 items  https://www.channelionline.com/rss.xml
-       e.g. মাঙ্কিপক্স মোকাবেলায় সরকারের প্রস্তুতির যে বার্তা স্বাস্থ্যমন্ত্রীর
+       e.g. বাংলা পপে আরবি র‍্যাপ, কোনালের গানের মডেল তমা
 [OK ] Daily Star Bangla        1 items  https://bangla.thedailystar.net/rss.xml
        e.g. শেরপুর-৩ আসনের জামায়াত প্রার্থী মারা গেছেন
-[OK ] BBC World               34 items  https://feeds.bbci.co.uk/news/world/rss.xml
-       e.g. Iran in public shutdown over flu outbreak and gas shortages
+[OK ] Hi News                 25 items  https://www.hinewsbd.com/rss.xml
+       e.g. রাতে খেজুর খাওয়ার উপকারিতা: ঘুম, হজম ও শরীরের শক্তিতে কতটা সহায়ক?
+[OK ] Ajker Patrika           20 items  https://www.ajkerpatrika.com/feed
+       e.g. শ্রীমঙ্গল স্টেশনে কলেজছাত্রকে মারধর; সাম্প্রদায়িক কটূক্তি, কী ঘটেছিল
+[OK ] Tech BD                 20 items  https://tech-bd.com/feed
+       e.g. Your broadband is light bouncing down a glass thread thinner than a hair
+[OK ] Tech Bongo (YouTube)    15 items  https://www.youtube.com/feeds/videos.xml?channel_id=UCEzjxFqzJ5k-M7iIL04HS0A
+       e.g. Best camera phone Vivo X300 Pro Review in Bangla | Best phone under 90k Budget | Tech Bongo
+[OK ] Amar Desh               20 items  https://dailyamardesh.com/feed
+       e.g. পিছিয়ে ২২ ডিসেম্বর শুরু হচ্ছে ডি থ্রি টি–টোয়েন্টি
+[OK ] BD24Live                10 items  https://www.bd24live.com/feed
+       e.g. Terrorist activities in hills will not be tolerated: Home Minister
+[OK ] MTnews24                20 items  https://www.mtnews24.com/feed
+       e.g. বিয়েতে উপহার মিলল ২১০ বিঘা জমি-পেট্রোল পাম্প ও ২ কোটি টাকা
+[OK ] Zoom Bangla             30 items  https://www.zoombangla.com/feed
+       e.g. গরম লোহার ছ্যাঁকা ও বুলেট দমাতে পারেনি ‘মুক্তিবেটি’ কাঁকন বিবিকে
+[OK ] NewsBangla24            50 items  https://www.newsbangla24.com/rss.xml
+       e.g. গোপন সফরে মস্কোয় এফবিআই প্রধান
+[OK ] Agamir Somoy           100 items  https://www.agamirsomoy.com/feed.xml
+       e.g. এবার বাংলাদেশ থেকে চিনা ড্রোন ভারতে!
+[OK ] Somoyer Konthosor       50 items  https://www.somoyerkonthosor.com/feed
+       e.g. যুবদল নেতা নিহতের জেরে ঈশ্বরদীতে জামায়াতের ৪ নেতার বাড়িতে আগুন
+[OK ] Daily Bangladesh        10 items  https://www.daily-bangladesh.com/feed
+       e.g. গুলিতে যুবদল নেতা খুনের পর তিন জামায়াত নেতার বাড়িতে অগ্নিসংযোগ
+[OK ] Sangbad                120 items  https://www.sangbad.net.bd/rss.xml
+       e.g. ককটেল বিস্ফোরণ মামলায় সাবেক এমপি সোহেল রিমান্ডে
+[OK ] Sobdik                  10 items  https://sobdik.com/feed
+       e.g. এল কুরুক্ষেত্রের মাটি থেকে পুরীর ধ্বজা! কৃষ্ণময় ব্রিগেডে গীতা পাঠের উৎসব, নেতৃত্বে ‘সনাতনী’ শুভেন্দু
+[OK ] Desher Sangbad          10 items  https://deshersangbad.com/feed
+       e.g. সরকারি ওয়েবসাইটের ডিজাইন বদলাতে শিক্ষার্থী ও ফ্রিল্যান্সারদের
+[OK ] HBnews24                50 items  https://hbnews24.com/feed
+       e.g. প্রথম ধাপে দেশের ৬৩ জেলার ১২৭টি উপজেলার ১ হাজার ৩৫টি ইউনিয়ন পরিষদে ভোটগ্রহণ ২১ জানুয়ারি
+[OK ] Bangla News Express     10 items  https://banglanewsexpress.com/feed
+       e.g. আনসার ও গ্রাম প্রতিরক্ষা বাহিনী উপজেলা প্রশিক্ষক প্রশ্ন সমাধান ২০২৬ PDF, Ansarvdp Upazila Trainer Ex
+[OK ] Daily Eaibangla         10 items  https://dailyeaibangla.com/feed
+       e.g. জন্মদিনে বৃদ্ধাশ্রমে ডিএনসিসি প্রশাসক, প্রবীণদের খোঁজখবর ও উপহার প্রদান
+[OK ] Somoy TV (YouTube)      15 items  https://www.youtube.com/feeds/videos.xml?channel_id=UCxHoBXkY88Tb8z1Ssj6CWsQ
+       e.g. আজ রাতের বৈঠকেই আসতে পারে জিম্মি মুক্তির সিদ্ধান্ত: লাল জার লম বম | Lal Jar Lom Bom | Somoy TV
+[OK ] Jamuna TV (YouTube)     15 items  https://www.youtube.com/feeds/videos.xml?channel_id=UCN6sm8iHiPd0cnoUardDAnw
+       e.g. চবিতে বর্ণিল আয়োজনে ন্যাশনাল ক্যাম্পাস জার্নালিজম ফেস্ট অনুষ্ঠিত | Campus Journalism Fest | JamunaTV
+[OK ] Ekattor TV (YouTube)    15 items  https://www.youtube.com/feeds/videos.xml?channel_id=UCtqvtAVmad5zywaziN6CbfA
+       e.g. 🔴LIVE: EKATTOR TV LIVE | একাত্তর টিভি সরাসরি
+[OK ] BBC World               35 items  https://feeds.bbci.co.uk/news/world/rss.xml
+       e.g. Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
 [OK ] Al Jazeera              25 items  https://www.aljazeera.com/xml/rss/all.xml
-       e.g. India quarantines over 400 people after Nipah outbreak deaths
+       e.g. Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote
 [OK ] CNN World               29 items  http://rss.cnn.com/rss/edition_world.rss
        e.g. Markets digest bank earnings after recent turmoil
 [OK ] The Guardian            45 items  https://www.theguardian.com/world/rss
-       e.g. ‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa
-[OK ] New York Times          56 items  https://rss.nytimes.com/services/xml/rss/nyt/World.xml
-       e.g. Far-Right Party to Govern Part of Germany for 1st Time Since 1945
+       e.g. Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister
+[OK ] New York Times          55 items  https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+       e.g. Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government
 [OK ] Washington Post         17 items  https://feeds.washingtonpost.com/rss/world
-       e.g. Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill
+       e.g. U.K. intelligence agency encourages sleuths to solve cryptic Christmas card
 [OK ] Sky News                10 items  https://feeds.skynews.com/feeds/rss/world.xml
-       e.g. British troops dig trenches on Estonia's border to counter possible Russian attacks
-[OK ] Deutsche Welle         150 items  https://rss.dw.com/rdf/rss-en-all
-       e.g. Deadly attacks against journalists declined in 2026 — RSF report shows
+       e.g. Nvidia cuts Jensen Huang's salary by 99.9999%
+[OK ] Deutsche Welle         147 items  https://rss.dw.com/rdf/rss-en-all
+       e.g. UK bans visas for Eritrean nationals over refused migrant returns
 [OK ] Anadolu Agency          30 items  https://www.aa.com.tr/en/rss/default?cat=guncel
-       e.g. Eight East Asian football associations endorse Infantino for FIFA reelection
+       e.g. Belgium hit by cyberattacks targeting telecom customers, hotel bookings
 [OK ] Bloomberg               20 items  https://feeds.bloomberg.com/markets/news.rss
-       e.g. What to Expect From the Next Congress on Nvidia, Iran, Tariffs and More
+       e.g. Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks
 [OK ] Fox News                25 items  https://moxie.foxnews.com/google-publisher/world.xml
-       e.g. Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation
+       e.g. Huckabee presses Israel on settler violence but warns of distorted figures as Democrats ramp up scru
 [OK ] NBC News                25 items  https://feeds.nbcnews.com/nbcnews/public/news
-       e.g. NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang
+       e.g. Israeli parliament to vote on new coalition government led by Eisenkot
 [OK ] ABC News                25 items  https://abcnews.go.com/abcnews/internationalheadlines
-       e.g. Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died
-[OK ] The Times of India      46 items  https://timesofindia.indiatimes.com/rssfeedstopstories.cms
-       e.g. NCP (SP) makes case for Supriya Sule as 1st woman Maharashtra CM; Raut dares BJP
-[OK ] Dawn                    26 items  https://www.dawn.com/feeds/home
-       e.g. Asian Development Bank keeps Pakistan’s growth forecast unchanged at 3.7pc
+       e.g. Canada will create foreign spy service to gather intelligence on trade and diplomacy
+[OK ] The Times of India      45 items  https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+       e.g. Big Rafale breakthrough: France clears Indian weapons integration, 114-jet deal in sight
+[OK ] Dawn                    27 items  https://www.dawn.com/feeds/home
+       e.g. Govt, opposition express willingness for talks but continue to trade blame in Senate
 [OK ] Arab News               50 items  https://www.arabnews.com/rss.xml
-       e.g. Nadeen Ayoub opens search for next Miss Palestine
+       e.g. About 31 babies a minute are born into hunger, charity says
 [OK ] Xinhua                  20 items  http://www.xinhuanet.com/english/rss/worldrss.xml
        e.g. Palestinians clash with Israeli soldiers after protest against Pence visit
 
-29/29 feeds returned items.
+50/50 feeds returned items.
 
 === /bd — top 10 Bangladesh ===
-1. [Channel i] মাঙ্কিপক্স মোকাবেলায় সরকারের প্রস্তুতির যে বার্তা স্বাস্থ্যমন্ত্রীর
-   https://www.channelionline.com/govt-capable-handling-ompox/
-2. [Google News BD (Bangla)] গণভবনে জুলাই স্মৃতি জাদুঘর প্রতিষ্ঠার উদ্যোগ নিয়েছিলেন প্রধানমন্ত্রী : মাহদী আমিন - Bangladesh Sangbad Sangstha (BSS)
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKaDNPTDVXQVlIUWNoRVhOUVIycGVwWEt4X2hYMjF4SFFMX21ReUQxWnZtd0kzMl8xWkZmQW1mNlp0NHhnaHlkNER5SG1fM05laUNsVXdGTldSUnNk?oc=5
-3. [Google News BD (English)] ‘Natural death’, suicide and silence: Gendered disposability in the Bangladesh-Gulf labour migration circuit - Oxford Law Blogs
-   https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWF3RFpuNUl2Y0xsVzRTczVXTFhPSDB3TGthLUs0SzFtYmtsYmVjVXlVeWU5QmZHMnYzVno5N0gzRVVnNW5tQVFWbzc1LUhuVnVLeld5bVl3Mkx0RnkzelpxdnA5dWFmTzdtNnR4OWo4MGd4eXdSVm95X2QwbGFKNkx4b3dhUzI3aUVNcEJSbHJybHA2dWFxRzNmRTI1VEMxMDBoZl9DTlR1dHdGYVN1NndDdw?oc=5
-4. [Google News BD (Bangla)] ওয়ানডেতে ৩৪ বার হোয়াইটওয়াশ হয়েছে বাংলাদেশ, বাকি কার কী অবস্থা - Daily Times Of Bangladesh
-   https://news.google.com/rss/articles/CBMivgJBVV95cUxOUkxPeXJxamNVY1FmTk1mU2JhZDF6b1F4Zy11ekc0R0VrNzJ6VnFlREw4UTFOa0xzU1Awd3dXUEpoc1JEZ280Q0Rqb2o1bjN4VGxhei00bDNqX24wUFRSU2xRcjgtMXRqQmt5TER3TnU0UUJEamlwZ0VJRExTVXNzcUU5bEtDQ1d6UnNIbFBZX0Y5SUQ1NU9pTlpPakF1QmJleURtczNmbm5ZME1rejFwTjN4NGZ5U0tKWVdzeFk5ZnNuNmJRWEw1RUJqbVlaUkdLcUFJYjdSZWptTGJLaEdaRTRhRVZfWmxXT0tpQWppQzNEZW5HaHRJb3gyaXdRUTZ2aEdTWEQ0c21CQmJDR05lWkVGLXVkYklaNUhrS282ODRqcUthek1uMEgtaWozTTdwRVNXbVo3c1l4eUdSbFE?oc=5
-5. [Google News BD (English)] Sungrow Strengthens C&I Energy Resilience with Solar-plus-Storage in Bangladesh - ACROFAN USA
-   https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GSzRyQlFfazAxTmptLUpzV1VVODZ0emVMb2xlRzc4MEV6dXFWX2dyU2ZhcV8xaXZrUk1Ndldfel9RM0tMMkZBZVdmbEpOSk1IWnN1azlDYkFhbjdT?oc=5
-6. [Google News BD (Bangla)] বাংলাদেশের অর্থনীতিতে ধীরগতি, জিডিপি প্রবৃদ্ধির পূর্বাভাস কমাল এডিবি - বাংলা টেলিগ্রাফ
-   https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUkJWakw3dVVzQm1QUkNGT2lJWW95MWpUc3NYelJJWEg2YTNtMUVpNjlUbWxXcHVSeVg3WUtGLXFDblBFa3BSMGNYWlB3Y2UycFU0VTd4RVVMUQ?oc=5
-7. [Channel i] সাড়া জাগানো সেই ‘রেডরাম’ এবার চ্যানেল আইতে
-   https://www.channelionline.com/redram-comes-channel-i/
-8. [Prothom Alo English] PM urges armed forces to stay loyal to constitution, people
-   https://en.prothomalo.com/bangladesh/u4fddu3wsz
-9. [Prothom Alo English] DB members detain freelancer and transfer nearly $275,000 from his account
-   https://en.prothomalo.com/bangladesh/7qtupk4my4
-10. [Prothom Alo] পরোটা বার্গার থেকে দুধ–চা কেক, ঢাকায় নতুন স্বাদের ৬ খাবার
-   https://www.prothomalo.com/lifestyle/recipe/im2lvdbcw7
+1. [NewsBangla24] গোপন সফরে মস্কোয় এফবিআই প্রধান
+   https://www.newsbangla24.com/international/289638/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8-%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%8B%E0%A7%9F-%E0%A6%8F%E0%A6%AB%E0%A6%AC%E0%A6%BF%E0%A6%86%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8
+2. [NewsBangla24] নেতাকর্মিদের ফেলে ভীতু বেড়ালের মতো পালিয়েছেন শেখ হাসিনা: রিজভী
+   https://www.newsbangla24.com/politics/289637/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A7%80%E0%A6%A4%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A4%E0%A7%8B-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%AD%E0%A7%80
+3. [NewsBangla24] ভারতে দ্রুত ছড়াচ্ছে নিপাহ ভাইরাস
+   https://www.newsbangla24.com/international/289636/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4-%E0%A6%9B%E0%A7%9C%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B9-%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%B8
+4. [NewsBangla24] নেতানিয়াহুকে কার্যালয় ছাড়ার নির্দেশ নেসেটের
+   https://www.newsbangla24.com/international/289635/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A8%E0%A7%87%E0%A6%B8%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0
+5. [Somoyer Konthosor] যুবদল নেতা নিহতের জেরে ঈশ্বরদীতে জামায়াতের ৪ নেতার বাড়িতে আগুন
+   https://www.somoyerkonthosor.com/post/2026/12/10/6b1ad78e2ffc0
+6. [NewsBangla24] বর্ডারে চলে আসেন, সেনাবাহিনী খপ করে ধরে নিয়ে আসবে: আবদুস সালাম
+   https://www.newsbangla24.com/politics/289634/%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80-%E0%A6%96%E0%A6%AA-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%A7%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%AC%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%A6%E0%A7%81%E0%A6%B8-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE
+7. [Somoyer Konthosor] অসহায় প্রতিবন্ধী কিশোরীর করুণ পরিণতি, ধর্ষণের শিকার হয়ে ৭ মাসের অন্তঃসত্ত্বা
+   https://www.somoyerkonthosor.com/post/2026/12/10/6b1ad22ea7ea1
+8. [Daily Bangladesh] গুলিতে যুবদল নেতা খুনের পর তিন জামায়াত নেতার বাড়িতে অগ্নিসংযোগ
+   https://www.daily-bangladesh.com/country/544727
+9. [Somoyer Konthosor] বালুমহলে আধিপত্য নিয়ে দুই গ্রুপের গোলাগুলি-অগ্নিসংযোগ, যুবদল নেতা নিহত
+   https://www.somoyerkonthosor.com/post/2026/12/10/6b1abf3f9f7b3
+10. [Somoyer Konthosor] ‘হাসিনা হাসিনা’ বলে লাভ নেই, খুনি হাসিনা আর দেশে আসবেন না: নিপুণ রায়
+   https://www.somoyerkonthosor.com/post/2026/12/10/6b1acfc7a1ee3
 
 === /world — top 5 international ===
-1. [NBC News] Lawmakers vote to spend billions, and years, fixing Britain’s crumbling Parliament
-   https://www.nbcnews.com/world/united-kingdom/lawmakers-vote-spend-billions-fixing-britains-crumbling-parliament-rcna613640
-2. [Anadolu Agency] Eight East Asian football associations endorse Infantino for FIFA reelection
-   https://www.aa.com.tr/en/sports/eight-east-asian-football-associations-endorse-infantino-for-fifa-reelection/4152828
-3. [New York Times] Far-Right Party to Govern Part of Germany for 1st Time Since 1945
-   https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
-4. [Anadolu Agency] Spotify cuts 400 jobs, proposes changes affecting 250 more in 2027 despite surging growth
-   https://www.aa.com.tr/en/economy/spotify-cuts-400-jobs-proposes-changes-affecting-250-more-in-2027-despite-surging-growth/4152823
-5. [Arab News] Nadeen Ayoub opens search for next Miss Palestine
-   https://www.arabnews.com/fashion/nadeen-ayoub-opens-search-for-next-miss-palestine-3015763
+1. [New York Times] Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government
+   https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+2. [Anadolu Agency] Belgium hit by cyberattacks targeting telecom customers, hotel bookings
+   https://www.aa.com.tr/en/europe/belgium-hit-by-cyberattacks-targeting-telecom-customers-hotel-bookings/4154938
+3. [Anadolu Agency] Italian premier urges Israel’s new government to choose peace over conflict
+   https://www.aa.com.tr/en/europe/italian-premier-urges-israel-s-new-government-to-choose-peace-over-conflict/4154937
+4. [New York Times] Lawmaker From Netanyahu’s Party Calls on Him to Resign
+   https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
+5. [Anadolu Agency] Homeless population in mainland France nearly doubles to 350,000 since 2012: Survey
+   https://www.aa.com.tr/en/europe/homeless-population-in-mainland-france-nearly-doubles-to-350-000-since-2012-survey/4154935
 
 === /trending — 10 BD + 5 world, newest first ===
-1. [Channel i] মাঙ্কিপক্স মোকাবেলায় সরকারের প্রস্তুতির যে বার্তা স্বাস্থ্যমন্ত্রীর
-2. [NBC News] Lawmakers vote to spend billions, and years, fixing Britain’s crumbling Parliament
-3. [Anadolu Agency] Eight East Asian football associations endorse Infantino for FIFA reelection
-4. [New York Times] Far-Right Party to Govern Part of Germany for 1st Time Since 1945
-5. [Anadolu Agency] Spotify cuts 400 jobs, proposes changes affecting 250 more in 2027 despite surging growth
-6. [Google News BD (Bangla)] গণভবনে জুলাই স্মৃতি জাদুঘর প্রতিষ্ঠার উদ্যোগ নিয়েছিলেন প্রধানমন্ত্রী : মাহদী আমিন - Bangladesh Sangbad Sangstha (BSS)
-7. [Google News BD (English)] ‘Natural death’, suicide and silence: Gendered disposability in the Bangladesh-Gulf labour migration circuit - Oxford Law Blogs
-8. [Arab News] Nadeen Ayoub opens search for next Miss Palestine
-9. [Google News BD (Bangla)] ওয়ানডেতে ৩৪ বার হোয়াইটওয়াশ হয়েছে বাংলাদেশ, বাকি কার কী অবস্থা - Daily Times Of Bangladesh
-10. [Google News BD (English)] Sungrow Strengthens C&I Energy Resilience with Solar-plus-Storage in Bangladesh - ACROFAN USA
-11. [Google News BD (Bangla)] বাংলাদেশের অর্থনীতিতে ধীরগতি, জিডিপি প্রবৃদ্ধির পূর্বাভাস কমাল এডিবি - বাংলা টেলিগ্রাফ
-12. [Channel i] সাড়া জাগানো সেই ‘রেডরাম’ এবার চ্যানেল আইতে
-13. [Prothom Alo English] PM urges armed forces to stay loyal to constitution, people
-14. [Prothom Alo English] DB members detain freelancer and transfer nearly $275,000 from his account
-15. [Prothom Alo] পরোটা বার্গার থেকে দুধ–চা কেক, ঢাকায় নতুন স্বাদের ৬ খাবার
+1. [NewsBangla24] গোপন সফরে মস্কোয় এফবিআই প্রধান
+2. [NewsBangla24] নেতাকর্মিদের ফেলে ভীতু বেড়ালের মতো পালিয়েছেন শেখ হাসিনা: রিজভী
+3. [NewsBangla24] ভারতে দ্রুত ছড়াচ্ছে নিপাহ ভাইরাস2026-12-10 17:16:23,804 - newsbot - WARNING - Feed failed, skipping Daily Bangladesh (https://www.daily-bangladesh.com/feed): The read operation timed out
+
+4. [NewsBangla24] নেতানিয়াহুকে কার্যালয় ছাড়ার নির্দেশ নেসেটের
+5. [Somoyer Konthosor] যুবদল নেতা নিহতের জেরে ঈশ্বরদীতে জামায়াতের ৪ নেতার বাড়িতে আগুন
+6. [NewsBangla24] বর্ডারে চলে আসেন, সেনাবাহিনী খপ করে ধরে নিয়ে আসবে: আবদুস সালাম
+7. [Somoyer Konthosor] অসহায় প্রতিবন্ধী কিশোরীর করুণ পরিণতি, ধর্ষণের শিকার হয়ে ৭ মাসের অন্তঃসত্ত্বা
+8. [Daily Bangladesh] গুলিতে যুবদল নেতা খুনের পর তিন জামায়াত নেতার বাড়িতে অগ্নিসংযোগ
+9. [Somoyer Konthosor] বালুমহলে আধিপত্য নিয়ে দুই গ্রুপের গোলাগুলি-অগ্নিসংযোগ, যুবদল নেতা নিহত
+10. [Somoyer Konthosor] ‘হাসিনা হাসিনা’ বলে লাভ নেই, খুনি হাসিনা আর দেশে আসবেন না: নিপুণ রায়
+11. [New York Times] Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government
+12. [Anadolu Agency] Belgium hit by cyberattacks targeting telecom customers, hotel bookings
+13. [Anadolu Agency] Italian premier urges Israel’s new government to choose peace over conflict
+14. [New York Times] Lawmaker From Netanyahu’s Party Calls on Him to Resign
+15. [Anadolu Agency] Homeless population in mainland France nearly doubles to 350,000 since 2012: Survey
 
 === /latest — latest 5 across all sources ===
-1. [Channel i] মাঙ্কিপক্স মোকাবেলায় সরকারের প্রস্তুতির যে বার্তা স্বাস্থ্যমন্ত্রীর
-2. [NBC News] Lawmakers vote to spend billions, and years, fixing Britain’s crumbling Parliament
-3. [Anadolu Agency] Eight East Asian football associations endorse Infantino for FIFA reelection
-4. [New York Times] Far-Right Party to Govern Part of Germany for 1st Time Since 1945
-5. [Anadolu Agency] Spotify cuts 400 jobs, proposes changes affecting 250 more in 2027 despite surging growth
+1. [NewsBangla24] গোপন সফরে মস্কোয় এফবিআই প্রধান
+2. [NewsBangla24] নেতাকর্মিদের ফেলে ভীতু বেড়ালের মতো পালিয়েছেন শেখ হাসিনা: রিজভী
+3. [NewsBangla24] ভারতে দ্রুত ছড়াচ্ছে নিপাহ ভাইরাস
+4. [NewsBangla24] নেতানিয়াহুকে কার্যালয় ছাড়ার নির্দেশ নেসেটের
+5. [Somoyer Konthosor] যুবদল নেতা নিহতের জেরে ঈশ্বরদীতে জামায়াতের ৪ নেতার বাড়িতে আগুন
 
-Total unique items across all feeds: 996 (duplicates removed: True)
+Total unique items across all feeds: 1556 (duplicates removed: True)
